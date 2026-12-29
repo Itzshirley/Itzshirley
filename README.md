@@ -4,7 +4,7 @@
 
 I build web applications with React, TypeScript and Python. I also help people troubleshoot the systems they use at work. My background includes software development at APBC Africa, ICT support at Kenya’s Ministry of Youth Affairs, Creative Economy and Sports, and volunteer teaching.
 
-[Portfolio](https://my-portfolio-shirleys.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shirley-achungo-a61a28404/)
+[Portfolio](https://itzshirley.github.io/PORTFOLIO/) · [LinkedIn](https://www.linkedin.com/in/shirley-achungo-a61a28404/)
 
 ## Selected projects
 
